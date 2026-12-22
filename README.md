@@ -85,7 +85,7 @@ filipe@github:~$ cat interesses.txt
 IT infrastructure, networking and Linux
 
 filipe@github:~$ cat objetivo.txt
-Grow in IT support and infrastructure
+Grow in the fields of IT Infrastructure and Data Analysis
 ```
 
 ## 🧰 Skills and tools
