@@ -20,7 +20,7 @@ filipe@github:~$ cat interesses.txt
 Infraestrutura de TI, redes e Linux
 
 filipe@github:~$ cat objetivo.txt
-Crescer na área de suporte e infraestrutura de TI
+Crescer na área de **infraestrutura de TI** e **Análise de dados**
 ```
 
 ## 🧰 Conhecimentos e ferramentas
